@@ -1,0 +1,5 @@
+{
+  "name": "Ask AI about a website",
+  "description": "A Chrome extension that opens in a side panel, allowing users to ask questions about the current webpage content using Pollinations.AI. No API key required.",
+  "requestFramePermissions": []
+}
