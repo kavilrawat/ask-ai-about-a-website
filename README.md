@@ -1,5 +1,11 @@
 # Ask AI about a website
 
+[![Chrome Web Store users](https://img.shields.io/chrome-web-store/users/ephfagfgbdpcgblddhdknpbefgljgjld?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/ask-ai-about-a-website/ephfagfgbdpcgblddhdknpbefgljgjld) [![Chrome Web Store rating](https://img.shields.io/chrome-web-store/rating/ephfagfgbdpcgblddhdknpbefgljgjld?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/ask-ai-about-a-website/ephfagfgbdpcgblddhdknpbefgljgjld)
+
+**[⬇ Install from the Chrome Web Store](https://chromewebstore.google.com/detail/ask-ai-about-a-website/ephfagfgbdpcgblddhdknpbefgljgjld)**
+
+<!-- TODO: screenshot -->
+
 Ask questions about the webpage you are reading from a Chrome side panel.
 
 ## Use it
@@ -25,3 +31,7 @@ Run `bash package-extension.sh` from this directory. The generated ZIP has `mani
 ## License
 
 MIT © Kavil Rawat
+
+---
+
+_Built with [Claude Code](https://claude.com/claude-code)._
